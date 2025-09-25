@@ -7,7 +7,8 @@
   "scripts": {
     "start": "nodemon",
     "dev": "node swaggerAutogen && nodemon index.js",
-    "setup-production": "pnpm install && pnpm --dir client install --prod=false && pnpm --dir client run build"
+    "setup-production": "pnpm install && pnpm --dir client install --prod=false && pnpm --dir client run build",
+    "vercel-build": "pnpm install && pnpm --filter ./client... install --prod=false && pnpm --filter ./client... run build"
   },
   "keywords": [],
   "author": "CourseName",
